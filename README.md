@@ -1,8 +1,8 @@
 # Friday Force-Push Excuses
 
-[![make.fun](https://img.shields.io/badge/make.fun-LIVE-blue)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
-[![competition](https://img.shields.io/badge/competition-Friday%20Force--Push%20Excuses-purple)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Gyokuen01/friday-force-push-excuses/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Gyokuen01/friday-force-push-excuses/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
 One line an AI agent offers right after rewriting `main` on a Friday:
 confident, faintly apologetic, and specific about how an agent's memory
